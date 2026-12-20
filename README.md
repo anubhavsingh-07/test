@@ -53,7 +53,7 @@ Link your accounts and see everything at a glance:
 </td>
 <td width="50%">
 
-### 🍅 Pomodoro Clock
+### ⏳ Pomodoro Clock
 Stay focused with a built-in timer:
 
 - ⏱️ **25m** and **45m** presets
