@@ -29,7 +29,7 @@
 
 ---
 
-## 🌈 What is DevHawk?
+## 🧑🏻‍💻 What is DevHawk?
 
 **DevHawk** is a **developer mirror**: a single dashboard that pulls together your stats from **GitHub**, **LeetCode**, and **Codeforces**, then helps you stay consistent with a built-in **Pomodoro timer**, **goal tracker**, and head-to-head **developer battles**. 🎯
 
